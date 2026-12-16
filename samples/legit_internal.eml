@@ -1,0 +1,35 @@
+Received: from exch01.northwind.example (exch01.northwind.example [10.0.4.12])
+ by mx1.northwind.example with ESMTPS id 2A2B2; Tue, 15 Dec 2026 09:12:47
+ +0000
+Authentication-Results: mx1.northwind.example; spf=pass
+ smtp.mailfrom=northwind.example; dkim=pass header.d=northwind.example;
+ dmarc=pass header.from=northwind.example
+From: Carlos Mendes <carlos.mendes@northwind.example>
+To: ana.silva@northwind.example
+Subject: Q4 SOC report
+Date: Tue, 15 Dec 2026 09:12:44 +0000
+Message-ID: <105b84ef73b5@northwind.example>
+Return-Path: <carlos.mendes@northwind.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==sample-boundary-0=="
+
+--==sample-boundary-0==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Ana,
+
+Attached is the Q4 SOC report we discussed. Comments welcome.
+
+Carlos
+
+--==sample-boundary-0==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Q4_SOC_report.pdf"
+MIME-Version: 1.0
+
+SGFybWxlc3MgcGxhY2Vob2xkZXIgdXNlZCB0byB0ZXN0IHBoaXNoaW5nLXRyaWFnZS4gTm90IGEg
+cmVhbCBmaWxlLgo=
+
+--==sample-boundary-0==--

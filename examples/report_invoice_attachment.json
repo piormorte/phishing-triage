@@ -1,0 +1,143 @@
+{
+  "verdict": "likely phishing",
+  "score": 100,
+  "findings": [
+    {
+      "id": "attachment-executable",
+      "title": "Executable or disk-image attachment",
+      "points": 35,
+      "evidence": [
+        "Invoice_4471.iso (sha256 6d7b5b2e6eeeacc6...)"
+      ],
+      "attack": "T1566.001",
+      "severity": "high"
+    },
+    {
+      "id": "display-name-spoof",
+      "title": "Display name shows a different email address",
+      "points": 25,
+      "evidence": [
+        "display name \"billing@northwind.example\" but the real address is payments@nw-invoices.example"
+      ],
+      "attack": "T1684.002",
+      "severity": "high"
+    },
+    {
+      "id": "attachment-html",
+      "title": "HTML/SVG attachment (credential page or HTML smuggling)",
+      "points": 25,
+      "evidence": [
+        "Payment_Details_4471.pdf.html (sha256 6d7b5b2e6eeeacc6...)"
+      ],
+      "attack": "T1566.001",
+      "severity": "high"
+    },
+    {
+      "id": "attachment-double-extension",
+      "title": "Double extension hides the real file type",
+      "points": 15,
+      "evidence": [
+        "Payment_Details_4471.pdf.html"
+      ],
+      "attack": "T1036.007",
+      "severity": "medium"
+    },
+    {
+      "id": "spf-softfail",
+      "title": "SPF result: softfail",
+      "points": 10,
+      "evidence": [
+        "spf=softfail in Authentication-Results"
+      ],
+      "attack": "T1684.002",
+      "severity": "medium"
+    },
+    {
+      "id": "urgency-language",
+      "title": "Pressure or urgency language",
+      "points": 10,
+      "evidence": [
+        "immediately",
+        "final notice",
+        "overdue"
+      ],
+      "attack": "",
+      "severity": "medium"
+    },
+    {
+      "id": "dmarc-none",
+      "title": "DMARC result: none",
+      "points": 5,
+      "evidence": [
+        "dmarc=none in Authentication-Results"
+      ],
+      "attack": "T1684.002",
+      "severity": "low"
+    },
+    {
+      "id": "dkim-none",
+      "title": "DKIM result: none",
+      "points": 5,
+      "evidence": [
+        "dkim=none in Authentication-Results"
+      ],
+      "attack": "T1684.002",
+      "severity": "low"
+    }
+  ],
+  "email": {
+    "subject": "Overdue invoice 4471 - final notice",
+    "from_name": "billing@northwind.example",
+    "from_address": "payments@nw-invoices.example",
+    "reply_to": [],
+    "return_path": "",
+    "date": "Tue, 15 Dec 2026 09:12:44 +0000",
+    "message_id": "<fd5ce29328ee@nw-invoices.example>",
+    "auth": {
+      "spf": "softfail",
+      "dkim": "none",
+      "dmarc": "none"
+    },
+    "hops": [
+      {
+        "from_host": "workstation",
+        "by_host": "smtp.nw-invoices.example",
+        "ip": "192.168.1.10"
+      },
+      {
+        "from_host": "smtp.nw-invoices.example",
+        "by_host": "mx1.northwind.example",
+        "ip": "198.51.100.23"
+      }
+    ],
+    "links": [],
+    "attachments": [
+      {
+        "filename": "Payment_Details_4471.pdf.html",
+        "content_type": "text/html",
+        "size": 68,
+        "sha256": "6d7b5b2e6eeeacc6b364e9fd123b6539230917568480055618f76ebdedbf828b"
+      },
+      {
+        "filename": "Invoice_4471.iso",
+        "content_type": "application/octet-stream",
+        "size": 68,
+        "sha256": "6d7b5b2e6eeeacc6b364e9fd123b6539230917568480055618f76ebdedbf828b"
+      }
+    ]
+  },
+  "iocs": {
+    "sender": "payments@nw-invoices.example",
+    "urls": [],
+    "domains": [],
+    "sha256": [
+      "6d7b5b2e6eeeacc6b364e9fd123b6539230917568480055618f76ebdedbf828b",
+      "6d7b5b2e6eeeacc6b364e9fd123b6539230917568480055618f76ebdedbf828b"
+    ],
+    "origin_ips": [
+      "192.168.1.10",
+      "198.51.100.23"
+    ]
+  },
+  "reputation": []
+}

@@ -1,0 +1,45 @@
+Received: from smtp.nw-invoices.example (smtp.nw-invoices.example
+ [198.51.100.23]) by mx1.northwind.example with ESMTPS id 9C3B2; Tue, 15 Dec
+ 2026 09:12:47 +0000
+Received: from workstation (unknown [192.168.1.10]) by
+ smtp.nw-invoices.example with ESMTP id 11A0; Tue, 15 Dec 2026 09:12:40 +0000
+Authentication-Results: mx1.northwind.example; spf=softfail
+ smtp.mailfrom=nw-invoices.example; dkim=none; dmarc=none
+From: "billing@northwind.example" <payments@nw-invoices.example>
+To: ana.silva@northwind.example
+Subject: Overdue invoice 4471 - final notice
+Date: Tue, 15 Dec 2026 09:12:44 +0000
+Message-ID: <fd5ce29328ee@nw-invoices.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==sample-boundary-0=="
+
+--==sample-boundary-0==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Invoice 4471 is overdue. This is the final notice: open the attached payment =
+details immediately to avoid a late fee.
+
+Accounts Receivable
+
+--==sample-boundary-0==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Payment_Details_4471.pdf.html"
+MIME-Version: 1.0
+
+SGFybWxlc3MgcGxhY2Vob2xkZXIgdXNlZCB0byB0ZXN0IHBoaXNoaW5nLXRyaWFnZS4gTm90IGEg
+cmVhbCBmaWxlLgo=
+
+--==sample-boundary-0==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_4471.iso"
+MIME-Version: 1.0
+
+SGFybWxlc3MgcGxhY2Vob2xkZXIgdXNlZCB0byB0ZXN0IHBoaXNoaW5nLXRyaWFnZS4gTm90IGEg
+cmVhbCBmaWxlLgo=
+
+--==sample-boundary-0==--

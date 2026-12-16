@@ -1,0 +1,32 @@
+Received: from mta7.mailer-service.example (mta7.mailer-service.example
+ [198.51.100.80]) by mx1.northwind.example with ESMTPS id 5D6E7; Tue, 15 Dec
+ 2026 09:12:47 +0000
+Authentication-Results: mx1.northwind.example; spf=pass
+ smtp.mailfrom=bounces.mailer-service.example; dkim=pass
+ header.d=northwind.example; dmarc=pass header.from=northwind.example
+From: Northwind Traders <news@northwind.example>
+To: ana.silva@northwind.example
+Subject: Northwind Traders - December product news
+Date: Tue, 15 Dec 2026 09:12:44 +0000
+Message-ID: <fe6e02093787@northwind.example>
+Return-Path: <bounce-8812@bounces.mailer-service.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="==sample-boundary-0=="
+
+--==sample-boundary-0==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Our December news: https://www.northwind.example/news/december
+
+--==sample-boundary-0==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><h1>December news</h1><p>Read about our new catalog on <a href=3D=
+"https://www.northwind.example/news/december">www.northwind.example</a>.</p><=
+p><a href=3D"https://www.northwind.example/unsubscribe?id=3D8812">Unsubscribe=
+</a></p></body></html>
+
+--==sample-boundary-0==--

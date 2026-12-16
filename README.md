@@ -116,4 +116,4 @@ low, and keyword checks can be evaded by rewording. The report always ends with 
 
 ---
 
-Author: **Yuri Martins** · [LinkedIn](https://www.linkedin.com/in/yuri-martins-581500431/) · [GitHub](https://github.com/piormorte)
+Author: **Yuri Martins** · [LinkedIn](https://www.linkedin.com/in/yuri-martins-soc/) · [GitHub](https://github.com/piormorte)
